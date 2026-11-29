@@ -1,3 +1,10 @@
+"""
+Automated tests for the mathematical equation registry.
+
+These tests verify registry integrity, equation evaluation,
+input validation, dimensional consistency, determinism,
+and basic data-handling behaviour.
+"""
 import numpy as np
 import pytest
 
