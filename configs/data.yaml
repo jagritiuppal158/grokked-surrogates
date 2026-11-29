@@ -1,0 +1,18 @@
+
+# Dataset generation configuration
+
+dataset:
+  output_dir: data/generated
+  default_samples: 1000
+  seeds:
+    - 42
+    - 123
+    - 456
+
+equations:
+  - poly_001
+  - poly_002
+  - trig_001
+  - exp_001
+  - log_001
+  - multi_001

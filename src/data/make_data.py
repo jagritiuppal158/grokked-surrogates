@@ -182,3 +182,33 @@ def generate_and_save_dataset(
         "dataset_path": dataset_path,
         "manifest_path": manifest_path,
     }
+
+def generate_from_config(config_path="configs/data.yaml"):
+
+    from src.data.config import load_data_config
+
+    config = load_data_config(config_path)
+
+    dataset_settings = config["dataset"]
+    equations = config["equations"]
+
+    output_dir = dataset_settings["output_dir"]
+    n_samples = dataset_settings["default_samples"]
+    seeds = dataset_settings["seeds"]
+
+    results = []
+
+    for equation_id in equations:
+
+        for seed in seeds:
+
+            result = generate_and_save_dataset(
+                equation_id=equation_id,
+                n_samples=n_samples,
+                seed=seed,
+                output_dir=output_dir,
+            )
+
+            results.append(result)
+
+    return results
