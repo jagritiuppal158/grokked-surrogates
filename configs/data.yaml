@@ -16,3 +16,11 @@ equations:
   - exp_001
   - log_001
   - multi_001
+
+splitting:
+  enabled: true
+  output_dir: data/splits
+  ratios:
+    - 0.70
+    - 0.15
+    - 0.15

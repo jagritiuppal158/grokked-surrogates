@@ -12,3 +12,9 @@ venv/
 
 # IDE
 .vscode/
+
+# Generated datasets and splits
+data/
+
+# Python cache
+*.pyc
