@@ -86,7 +86,13 @@ def validate_dataset(equation_id, X, y):
     return True
 
 
-def save_dataset(equation_id, X, y, seed, output_dir="data/generated"):
+def save_dataset(
+    equation_id,
+    X,
+    y,
+    seed,
+    output_dir: str | Path = "data/generated",
+):
 
     validate_dataset(equation_id, X, y)
 
