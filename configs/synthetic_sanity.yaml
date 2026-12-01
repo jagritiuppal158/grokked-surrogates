@@ -1,0 +1,7 @@
+# Separate synthetic sanity set only; never a replacement for SRSD-Feynman.
+# Two equations per existing difficulty tier from the toy registry.
+equations:
+  easy: [poly_001, poly_002]
+  medium: [mixed_001, multi_004]
+  hard: [exp_005, mixed_004]
+purpose: [H1c, sanity_checks]

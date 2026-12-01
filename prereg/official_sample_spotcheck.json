@@ -1,0 +1,19 @@
+{
+  "srsd_id": "FeynmanIICh34Eq11",
+  "dataset": "yoshitomo-matsubara/srsd-feynman_easy",
+  "dataset_revision": "25c8198",
+  "file": "train/feynman-ii.34.11.txt",
+  "row_index_zero_based": 0,
+  "inputs": [
+    0.6376767549962223,
+    1.3323679394883809e-11,
+    3.5402503232318426e-08,
+    4.754489514626244e-30
+  ],
+  "target": 31631868125.385235,
+  "expression": "x0 * x1 * x2 / (2 * x3)",
+  "prediction": 31631868125.385235,
+  "absolute_error": 0.0,
+  "verified": true,
+  "source_url": "https://huggingface.co/datasets/yoshitomo-matsubara/srsd-feynman_easy/resolve/25c8198/train/feynman-ii.34.11.txt"
+}

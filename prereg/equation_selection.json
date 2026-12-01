@@ -1,0 +1,61 @@
+{
+  "seed": 20261129,
+  "dev": [
+    "FeynmanIICh34Eq11",
+    "FeynmanICh18Eq16",
+    "FeynmanIICh8Eq7",
+    "FeynmanIICh37Eq1",
+    "FeynmanBonus1"
+  ],
+  "test": [
+    "FeynmanICh12Eq4",
+    "FeynmanIIICh15Eq27",
+    "FeynmanIICh2Eq42",
+    "FeynmanICh14Eq3",
+    "FeynmanIIICh7Eq38",
+    "FeynmanIICh3Eq24",
+    "FeynmanICh47Eq23",
+    "FeynmanICh27Eq6",
+    "FeynmanICh39Eq11",
+    "FeynmanIIICh15Eq12",
+    "FeynmanICh18Eq4",
+    "FeynmanICh34Eq10",
+    "FeynmanIIICh17Eq37",
+    "FeynmanBonus18",
+    "FeynmanIICh34Eq2",
+    "FeynmanIICh11Eq3",
+    "FeynmanIICh6Eq11",
+    "FeynmanIIICh14Eq14",
+    "FeynmanICh15Eq3t",
+    "FeynmanBonus3",
+    "FeynmanBonus16",
+    "FeynmanICh29Eq16",
+    "FeynmanIICh35Eq21",
+    "FeynmanICh30Eq3"
+  ],
+  "counts": {
+    "easy": {
+      "eligible": 23,
+      "dev_requested": 2,
+      "dev_selected": 2,
+      "test_requested": 8,
+      "test_selected": 8
+    },
+    "medium": {
+      "eligible": 36,
+      "dev_requested": 2,
+      "dev_selected": 2,
+      "test_requested": 10,
+      "test_selected": 10
+    },
+    "hard": {
+      "eligible": 37,
+      "dev_requested": 1,
+      "dev_selected": 1,
+      "test_requested": 6,
+      "test_selected": 6
+    }
+  },
+  "sha256": "86d8d9dec89e95df82dd209a10bbc2d81f181ed63397a0c2e018ff390da8a42f",
+  "complete": true
+}
