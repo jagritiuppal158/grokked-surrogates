@@ -1,26 +1,10 @@
-
-# Dataset generation configuration
-
+# Existing toy pipeline configuration; do not confuse this with the locked SRSD study.
 dataset:
   output_dir: data/generated
   default_samples: 1000
-  seeds:
-    - 42
-    - 123
-    - 456
-
-equations:
-  - poly_001
-  - poly_002
-  - trig_001
-  - exp_001
-  - log_001
-  - multi_001
-
+  seeds: [42, 123, 456]
+equations: [poly_001, poly_002, trig_001, exp_001, log_001, multi_001]
 splitting:
   enabled: true
   output_dir: data/splits
-  ratios:
-    - 0.70
-    - 0.15
-    - 0.15
+  ratios: [0.70, 0.15, 0.15]

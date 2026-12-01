@@ -1,0 +1,4 @@
+# PLACEHOLDER — NOT A VALID EXPERIMENT LOCKFILE YET.
+# Generate in the agreed first working Colab/Kaggle environment with:
+# python -m pip freeze > requirements.lock
+# Review and commit the resulting exact pins before the pilot.

@@ -1,20 +1,33 @@
-# Python bytecode and cache
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Pytest cache
 .pytest_cache/
-
-# Virtual environments
 .venv/
 venv/
 
-# IDE
+# Editors
 .vscode/
+.idea/
 
-# Generated datasets and splits
-data/
+# Secrets
+.env
+.env.*
+*.token
 
-# Python cache
-*.pyc
+# Generated / large artefacts
+/data/
+/research_data/
+/results/
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Runtime
+*.log
+.DS_Store
+
+tokens/
+
+results/

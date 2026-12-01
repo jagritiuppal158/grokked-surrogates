@@ -1,0 +1,8 @@
+# Person A/B implement the surrogate and oracle path; C audits query arrays and quality.
+query_budget_M: null # freeze from oracle performance on the five dev equations only
+query_distribution: source_distribution_inside_box
+same_query_array_across_checkpoints: true
+query_array_seed_parts: [equation, N, noise, replicate, query]
+exclude_training_points: true
+quality_monitoring_split: clean_monitoring
+quality_regions: [near, far, edge]

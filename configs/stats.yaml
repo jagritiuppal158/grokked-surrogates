@@ -1,0 +1,13 @@
+primary_tests: [H1a, H1b]
+alpha: 0.05
+multiple_testing: holm
+bootstrap_resamples: 10000
+bootstrap_levels: [equation, replicate]
+confidence_interval: 0.95
+equivalence_interval: 0.90
+sesoi: 0.10
+wilcoxon_zero_method: zsplit
+power_simulations: 2000
+power_alpha: 0.025
+power_equations: 24
+power_replicates: 10

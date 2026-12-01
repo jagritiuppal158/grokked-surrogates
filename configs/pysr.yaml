@@ -1,0 +1,15 @@
+# Starting configuration only. Person B must smoke-test installed PySR/Julia and freeze one global setting set in v1.
+niterations: 40
+populations: 15
+population_size: 33
+maxsize: 25
+parsimony: 0.0032
+binary_ops: ["+", "-", "*", "/", "^"]
+unary_ops: ["sqrt", "exp", "log", "sin", "cos", "tanh"]
+loss: null # Person B must choose a version-supported loss and freeze it
+parallelism: serial
+deterministic: true
+timeout: 600
+constraints: null # Person B must freeze any operator constraints globally
+eps: 0.05 # provisional; confirm its exact role in the installed PySR version
+# The same settings, including constraints and timeout, must apply to P0, P1* and all checkpoint conditions.

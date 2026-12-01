@@ -1,0 +1,34 @@
+# SRSD-Feynman protocol derived from the team guide; source-backed values pinned below.
+benchmark: SRSD-Feynman
+source_repository: https://github.com/omron-sinicx/srsd-benchmark
+source_revision: 7d00b45d56250717ac08a256dc9f79b836d61027
+source_archive_sha256: 2da144ba0b78f08977095da80e234194f4160ed1cddbda0ebfbabbdc5222e024
+registry: prereg/srsd_equations_verified.json
+selection_file: prereg/equation_selection.json
+selection_seed: 20261129
+selection_sha256: 86d8d9dec89e95df82dd209a10bbc2d81f181ed63397a0c2e018ff390da8a42f
+registry_file_sha256: f90b6c83440a87cf08c21c1794f9c47e246b5c2063395e264db20796fcb31b00
+selection_file_sha256: 52ab31fd51fab6d6d7dccf2c38e746831439113c1a9d11435133055981abcf9c
+equations_txt_sha256: 12e063994025150faa3a1011d79f02ab61572255db5b70c06c6161db907bbb75
+source_dataset_revisions:
+  easy: a14adbc
+  medium: f4646da
+  hard: 69e2bb2
+pysr_maxsize: 25
+pilot_N: [32, 64, 256]
+main_N: [64, 256, 1024]
+pilot_replicates: 3
+replicates: 10
+noise_levels: [0.0, 0.01, 0.05]
+selection_fraction: 0.25
+selection_minimum: 16
+monitoring_samples: 5000
+test_samples: 5000
+extrapolation_samples: 2000
+extrapolation_shell_fraction: 0.5
+max_invalid_fraction: 0.01
+standardize_inputs_and_target: true
+standardization_statistics: training_split_only
+pysr_uses_raw_units: true
+# M is chosen once from the oracle on development equations, then frozen for every condition.
+query_budget_M: null

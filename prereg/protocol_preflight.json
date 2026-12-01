@@ -1,0 +1,8133 @@
+{
+  "N": 1024,
+  "checks": 290,
+  "equations": 29,
+  "failed": 0,
+  "locked_test_split_created": false,
+  "passed": 290,
+  "registry_sha256": "f90b6c83440a87cf08c21c1794f9c47e246b5c2063395e264db20796fcb31b00",
+  "replicates": 10,
+  "results": [
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6965,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6908,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7028,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6937,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6966,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6845,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6883,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6890,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6879,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6908,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6927,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6915,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6829,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6992,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6881,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6907,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6927,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6901,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6912,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6880,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2787,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2776,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2744,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2807,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2803,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2776,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2798,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2785,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2793,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2774,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3869,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3859,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3857,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3887,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3749,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3806,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3832,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3822,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3906,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3812,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7502,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7483,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7477,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7474,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7460,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7462,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7435,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7521,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7369,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7421,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2783,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2773,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2778,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2811,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2737,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2735,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2733,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2821,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2803,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2737,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5660,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5823,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5720,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5645,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5603,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5654,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5673,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5603,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5718,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5669,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5539,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5496,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5460,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5588,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5603,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5590,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5505,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5562,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5525,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5421,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2811,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2825,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2726,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2776,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2793,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2813,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2814,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2747,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2724,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2678,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2798,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2846,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2788,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2745,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2783,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2845,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2694,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2836,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2814,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2779,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2749,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2769,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2771,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2823,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2661,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2674,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2759,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2739,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2700,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2778,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8772,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8818,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8743,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8714,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8702,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8747,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8756,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8769,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8753,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8742,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3878,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3781,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3802,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3782,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3833,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3762,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3824,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3847,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3817,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3874,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6349,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6401,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6444,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6404,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6347,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6437,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6427,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6417,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6406,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6415,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3932,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3895,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3819,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3912,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3908,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3891,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3816,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3894,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3767,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3922,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4797,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4720,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4715,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4786,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4810,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4722,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4725,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4823,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4792,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4799,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2697,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2702,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2759,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2834,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2816,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2829,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2739,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2674,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2814,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 2821,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6406,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6412,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6376,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6401,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6426,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6387,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6294,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6433,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6360,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6396,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3895,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3885,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3807,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3837,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3714,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3899,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3864,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3798,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3836,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3841,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3820,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3781,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3834,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3773,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3788,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3837,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3804,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3869,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3756,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3895,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5532,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5523,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5515,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5562,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5628,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5486,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5536,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5568,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5595,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5615,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6355,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6504,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6486,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6374,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6402,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6378,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6444,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6451,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6345,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 6371,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4840,
+          "fraction": 0.0024793388429752068,
+          "rejected": 12
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4697,
+          "fraction": 0.0019161166702150309,
+          "rejected": 9
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4727,
+          "fraction": 0.0025386079966151893,
+          "rejected": 12
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4734,
+          "fraction": 0.0023236163920574565,
+          "rejected": 11
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4761,
+          "fraction": 0.0027305187985717286,
+          "rejected": 13
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4808,
+          "fraction": 0.0018718801996672214,
+          "rejected": 9
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4826,
+          "fraction": 0.0016576875259013675,
+          "rejected": 8
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4779,
+          "fraction": 0.001464741577735928,
+          "rejected": 7
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4778,
+          "fraction": 0.0018836333193804938,
+          "rejected": 9
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4741,
+          "fraction": 0.0018983336848766082,
+          "rejected": 9
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3798,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3786,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3816,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3829,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3911,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3822,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3814,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3833,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3837,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 3850,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8914,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8948,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8947,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8935,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8921,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8883,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8903,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8931,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8983,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8915,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5551,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5493,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5564,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5605,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5480,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5531,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5590,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5500,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5571,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 5582,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8205,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8177,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8198,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8154,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8170,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8153,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8194,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8224,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8204,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 8217,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4814,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4839,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4821,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4825,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4761,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4756,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4734,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4760,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4797,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 4691,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7185,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 0,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7167,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 1,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7126,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 2,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7249,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 3,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7093,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 4,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7235,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 5,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7259,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 6,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7188,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 7,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7153,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 8,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "N": 1024,
+      "passed": true,
+      "rejection": {
+        "ext": {
+          "attempted": 7169,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "mon": {
+          "attempted": 20000,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "sel": {
+          "attempted": 1024,
+          "fraction": 0.0,
+          "rejected": 0
+        },
+        "train": {
+          "attempted": 4096,
+          "fraction": 0.0,
+          "rejected": 0
+        }
+      },
+      "rep": 9,
+      "srsd_id": "FeynmanICh30Eq3"
+    }
+  ],
+  "selection_sha256": "86d8d9dec89e95df82dd209a10bbc2d81f181ed63397a0c2e018ff390da8a42f"
+}

@@ -1,0 +1,21 @@
+# Values from the team guide. Person A must implement, benchmark and freeze the chosen global settings.
+width: 128
+depth: 3
+activation_candidates: [tanh, silu]
+activation: null # choose one globally using the development pilot
+optimizer: AdamW
+learning_rate_candidates: [0.0003, 0.001, 0.003]
+learning_rate: null # select on toy smoke test, then freeze globally
+weight_decay_candidates: [0.0001, 0.001, 0.01, 0.1]
+weight_decay: null # pilot grid; chosen globally by the preregistered go rule
+init_scale_candidates: [1.0, 3.0, 10.0]
+init_scale: null # pilot grid; scale all weights and biases
+batch: full
+pilot_steps: 200000
+main_steps_cap: 1000000
+ckpt_minutes: 10
+save_snaps: true
+tau_fit: 0.0001
+R: 10
+k: 5
+gap: 0.05

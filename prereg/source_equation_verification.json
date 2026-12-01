@@ -1,0 +1,760 @@
+{
+  "failed": 6,
+  "passed": 101,
+  "registry": "prereg/srsd_equations_verified.json",
+  "results": [
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.1387943023623805e-13,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh6Eq20"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.273977616501804e-13,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh6Eq20b"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh8Eq14"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.1700652591319407e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh10Eq7"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh12Eq1"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 6.069629579544397e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh12Eq2"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.5842918658447e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh12Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh12Eq5"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh12Eq11"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh13Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh13Eq12"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh14Eq3"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh14Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh15Eq10"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh15Eq3t"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.019881480040342e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh15Eq3x"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.3621031055052437e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh16Eq6"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh18Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh18Eq12"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh18Eq16"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.6223418496995836e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh24Eq6"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh25Eq13"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh26Eq2"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh27Eq6"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.6722196100689171e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh29Eq16"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh30Eq3"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh30Eq5"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.3475087378658955e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh32Eq17"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.0853608352653118e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh34Eq10"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh34Eq8"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.2829470258321557,
+      "passed": false,
+      "samples": 512,
+      "srsd_id": "FeynmanICh34Eq14"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh37Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 5.406309046420303e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh38Eq12"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh39Eq10"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.7025389102877026e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh39Eq11"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh39Eq22"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.1073450623245138e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh40Eq1"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.146806081730494e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh41Eq16"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh43Eq16"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh43Eq31"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.951518394058253e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh43Eq43"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh44Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh47Eq23"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 6.539040230165802e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh48Eq2"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanICh50Eq26"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.048269176299755e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh2Eq42"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh3Eq24"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.5578871881463896e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh4Eq23"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.420658267366715e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh6Eq11"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 5.071483569700034e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh6Eq15a"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.955476444197579e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh6Eq15b"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.1242444478052385e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh8Eq7"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.128030736152374e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh10Eq9"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh11Eq3"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.3911443657957528e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh11Eq17"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.460189206470004e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh11Eq20"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.4149508563624405e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh11Eq27"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh11Eq28"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 6.344749391077803e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh13Eq17"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.2175276467074992e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh13Eq23"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.197587048716702e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh13Eq34"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh15Eq4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh15Eq5"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.598240440193207e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh21Eq32"
+    },
+    {
+      "finite_fraction": 0.1328125,
+      "max_relative_difference": null,
+      "passed": false,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh24Eq17"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh34Eq2a"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh34Eq2"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh34Eq11"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh34Eq29a"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.016839724090893e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh34Eq29b"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh35Eq18"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.507334120233123e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh35Eq21"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.676373995014351e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh36Eq38"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.2270951210048653e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh37Eq1"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh38Eq3"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIICh38Eq14"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 7.715475544249315e-14,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh4Eq32"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 7.725714179236186e-14,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh4Eq33"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 6.924916533112421e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh7Eq38"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.707396951237019e-13,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh8Eq54"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.9295939644011417,
+      "passed": false,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh9Eq52"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh10Eq19"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 7.224266946327122e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh13Eq18"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 2.8332245711648696e-14,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh14Eq14"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh15Eq12"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.063049578043616e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh15Eq14"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh15Eq27"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh17Eq37"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 9.238354407671582e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh19Eq51"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanIIICh21Eq20"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 8.562678488013471e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus1"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus3"
+    },
+    {
+      "finite_fraction": 0.5234375,
+      "max_relative_difference": null,
+      "passed": false,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus4"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.011350857464388e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus5"
+    },
+    {
+      "finite_fraction": 0.744140625,
+      "max_relative_difference": null,
+      "passed": false,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus7"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.0,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus8"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 5.528699981309906e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus9"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.329301935368091e-14,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus10"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 6.855579983984431e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus11"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.4010943924211457e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus12"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 0.9103325944925695,
+      "passed": false,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus13"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.8061481991670294e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus14"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 1.9126051410839046e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus15"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 3.811810363510746e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus16"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 7.778823136162214e-14,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus18"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 4.562322259377903e-15,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus19"
+    },
+    {
+      "finite_fraction": 1.0,
+      "max_relative_difference": 8.692587775650803e-16,
+      "passed": true,
+      "samples": 512,
+      "srsd_id": "FeynmanBonus20"
+    }
+  ],
+  "source_archive": "srsd-source.zip",
+  "source_archive_sha256": "2da144ba0b78f08977095da80e234194f4160ed1cddbda0ebfbabbdc5222e024",
+  "source_repository": "https://github.com/omron-sinicx/srsd-benchmark",
+  "source_revision": "7d00b45d56250717ac08a256dc9f79b836d61027"
+}

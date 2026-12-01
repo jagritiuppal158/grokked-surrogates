@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+scikit-learn
+sympy
+matplotlib
+PyYAML
+pytest
+statsmodels
+huggingface_hub
+pysr
