@@ -1,0 +1,59 @@
+import sys, types
+import numpy as np
+import torch
+from src.data.srsd_registry import load_registry
+from src.infra import store
+from src.train.select_surrogate import (early_stop_step, load_surrogate, match_control, nearest,
+                                        pick_checkpoints, snapshot_steps)
+from src.train.signals import effective_rank
+from src.train.batched_mlp import BatchedMLP
+from src.train.train_job import train_job
+
+SPEC = {r["srsd_id"]: r for r in load_registry("prereg/srsd_equations_verified.json")}["FeynmanICh18Eq16"]
+
+
+def test_pick_checkpoints_order():
+    snaps = [int(x) for x in np.unique(np.logspace(0, 5, 40).astype(int))]
+    steps = np.array(snaps); sel = np.where(steps > 3e3, 1e-4, 0.5)
+    c = pick_checkpoints(steps, sel, snaps, 1e3, 4e4, 1e5)
+    assert c["C_fit"] < c["C_pre"] < c["C_grok"] < c["C_post"]
+    assert abs(np.log(c["C_pre"]) - np.log(np.sqrt(1e3 * 4e4))) < 0.3
+
+
+def test_early_stop_patience():
+    steps = np.arange(0, 1000, 10); sel = np.abs(steps - 300) / 300 + 0.01
+    assert early_stop_step(steps, sel, 1000) == 300
+
+
+def test_match_control_and_unmatched():
+    cs = np.array([1, 10, 100]); cm = np.array([0.5, 0.2, 0.05])
+    assert match_control(0.2, cs, cm, [1, 10, 100]) == 10
+    assert match_control(0.9, cs, cm, [1, 10, 100]) is None
+
+
+def test_effective_rank_bounds():
+    m = BatchedMLP(3, 32, 3, "tanh", 1.0, seeds=(1,))
+    with torch.no_grad():
+        m.W[1].copy_(torch.eye(32)); m.W[2].copy_(torch.eye(32))
+    assert abs(float(effective_rank(m)[0]) - 32) < 1e-3
+    with torch.no_grad():
+        m.W[1].copy_(torch.ones(32, 32)); m.W[2].copy_(torch.ones(32, 32))
+    assert float(effective_rank(m)[0]) < 1.01
+
+
+def test_surrogate_matches_training_prediction(tmp_path):
+    r = train_job(SPEC, 32, 0.0, [0, 1], 1.0, 3e-3, 1e-3, "tanh", 16, 2, steps=100, n_eval=10, n_snaps=4,
+                  n_mon=300, device="cpu", root=tmp_path)
+    steps = snapshot_steps(r["job_dir"]); assert steps[-1] == 100
+    f = load_surrogate(r["job_dir"], 100, 1)
+    X = np.random.default_rng(0).uniform(1, 5, size=(7, 4))
+    y = f(X); assert y.shape == (7,) and np.isfinite(y).all()
+
+
+def test_remote_files(monkeypatch):
+    class Fake:
+        def __init__(self, token=None): pass
+        def list_repo_files(self, repo, repo_type=None): return ["a/x.json", "b/y.json", "a/z.pt"]
+    monkeypatch.setitem(sys.modules, "huggingface_hub", types.SimpleNamespace(HfApi=Fake))
+    monkeypatch.setenv("HF_TOKEN", "t"); monkeypatch.setattr(store, "REPO", "o/r")
+    assert store.remote_files("a/") == ["a/x.json", "a/z.pt"]
