@@ -1,15 +1,29 @@
-# Starting configuration only. Person B must smoke-test installed PySR/Julia and freeze one global setting set in v1.
+# Provisional global PySR configuration for the SRSD development pilot.
+# DO NOT freeze until oracle recovery/runtime have been measured on all 5 dev equations.
 niterations: 40
 populations: 15
 population_size: 33
 maxsize: 25
 parsimony: 0.0032
+constraints: null
+
+# One global operator set for every development and test equation.
 binary_ops: ["+", "-", "*", "/", "^"]
 unary_ops: ["sqrt", "exp", "log", "sin", "cos", "tanh"]
-loss: null # Person B must choose a version-supported loss and freeze it
-parallelism: serial
+
+loss: "loss(x, y) = (x - y)^2"
+precision: 64
+
+timeout: 600  # provisional seconds; replace by 3 x median dev-job runtime
+
+eps: 0.05
+selection_floor: 1.0e-10
+
+parallelism: "serial"
 deterministic: true
-timeout: 600
-constraints: null # Person B must freeze any operator constraints globally
-eps: 0.05 # provisional; confirm its exact role in the installed PySR version
-# The same settings, including constraints and timeout, must apply to P0, P1* and all checkpoint conditions.
+verbosity: 0
+progress: false
+temp_equation_file: false
+
+# Query budget is selected with the oracle on development equations only.
+query_budget_M: null
