@@ -166,3 +166,24 @@ def save_replicate(data, output_dir, prefix):
     sidecar=output_dir/f"{prefix}.json"; tmp=sidecar.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(manifest,indent=2,sort_keys=True)+"\n",encoding="utf-8"); tmp.replace(sidecar)
     return npz,sidecar
+
+
+# Shared SR query interface (Person A and B use the same function).
+"""Code to add to src/data/research_protocol.py for shared SR query inputs."""
+
+def query_inputs(spec, N, noise, rep, M, max_rejection_fraction=0.01):
+    """Generate the single deterministic query array shared by ORACLE and checkpoints.
+
+    This deliberately reuses research_protocol's private sampling and seed helpers so
+    query distributions, validity filtering, and seed derivation match the research data
+    protocol. Keep this helper in research_protocol.py so Person A and B import the same
+    implementation.
+    """
+    if not isinstance(M, int) or isinstance(M, bool) or M <= 0:
+        raise ValueError("M must be a positive integer")
+    eq = str(spec["srsd_id"])
+    rng = _rng(eq, N, noise, rep, "query")
+    X, rejected, attempted = _draw_valid(
+        spec, rng, M, max_rejection_fraction=max_rejection_fraction
+    )
+    return np.asarray(X, dtype=np.float64)
