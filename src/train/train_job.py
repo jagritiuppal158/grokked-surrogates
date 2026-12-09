@@ -1,4 +1,4 @@
-"""Resumable full-batch training of R replicates of one (equation, N, noise, alpha) job.
+"""Resumable full-batch training of R replicates of one (equation, N, noise, alpha) job (Person A).
 
 Design rules
   * Full-batch AdamW => training is deterministic, so a resumed run reproduces an uninterrupted one.
@@ -20,16 +20,67 @@ from src.train.batched_mlp import BatchedMLP, standardise
 from src.train.signals import effective_rank, nmse
 
 
+def _fmt(x):
+    """Scalar -> '0.001'; per-replicate list -> 'v<hash>' so job ids stay short but unique."""
+    if np.ndim(x) == 0:
+        return f"{float(x):g}"
+    import hashlib
+    return "v" + hashlib.sha1(json.dumps([float(v) for v in x]).encode()).hexdigest()[:6]
+
+
 def job_id(eq, N, noise, alpha, lr, wd, act, tag=""):
-    return f"{eq}_N{N}_n{noise:g}_a{alpha:g}_lr{lr:g}_wd{wd:g}_{act}{('_' + tag) if tag else ''}"
+    return f"{eq}_N{N}_n{noise:g}_a{alpha:g}_lr{_fmt(lr)}_wd{_fmt(wd)}_{act}{('_' + tag) if tag else ''}"
+
+
+class BatchedAdamW:
+    """AdamW where every replicate (dim 0 of each parameter) has its OWN lr and weight decay.
+
+    Same maths as torch.optim.AdamW (decoupled decay applied first, bias-corrected moments), so one job can
+    sweep many (lr, wd) values as extra replicates for almost no extra time.
+    """
+
+    def __init__(self, params, lr, wd, betas=(0.9, 0.999), eps=1e-8):
+        self.params = list(params); self.b1, self.b2, self.eps = betas[0], betas[1], eps
+        R = self.params[0].shape[0]; dev = self.params[0].device
+        self.lr = torch.as_tensor(np.broadcast_to(np.asarray(lr, float), (R,)).copy(), dtype=torch.float32, device=dev)
+        self.wd = torch.as_tensor(np.broadcast_to(np.asarray(wd, float), (R,)).copy(), dtype=torch.float32, device=dev)
+        self.m = [torch.zeros_like(p) for p in self.params]; self.v = [torch.zeros_like(p) for p in self.params]
+        self.t = 0
+
+    def zero_grad(self, set_to_none=True):
+        for p in self.params:
+            p.grad = None
+
+    @torch.no_grad()
+    def step(self):
+        self.t += 1
+        c1, c2 = 1 - self.b1 ** self.t, 1 - self.b2 ** self.t
+        for p, m, v in zip(self.params, self.m, self.v):
+            sh = (-1,) + (1,) * (p.dim() - 1)
+            lr, wd = self.lr.view(sh), self.wd.view(sh)
+            p.mul_(1 - lr * wd)
+            m.mul_(self.b1).add_(p.grad, alpha=1 - self.b1)
+            v.mul_(self.b2).addcmul_(p.grad, p.grad, value=1 - self.b2)
+            p.addcdiv_(-lr * m / c1, (v / c2).sqrt().add_(self.eps))
+
+    def state_dict(self):
+        return {"m": self.m, "v": self.v, "t": self.t}
+
+    def load_state_dict(self, s):
+        for a, b in zip(self.m, s["m"]): a.copy_(b)
+        for a, b in zip(self.v, s["v"]): a.copy_(b)
+        self.t = s["t"]
 
 
 def load_data(spec, N, noise, reps, device="cpu", n_mon=5000):
     """Stack the datasets of several replicates into tensors (R,n,d). Standardise with TRAIN stats only."""
     parts = {k: [] for k in ("Xtr", "ytr", "Xsel", "ysel", "Xmon", "ymon")}
     stats = []
+    cache = {}                       # repeated rep ids (e.g. a wd sweep on the same data) are built once
     for r in reps:
-        d = make_replicate(spec, N, noise, r, n_mon=n_mon)
+        if r not in cache:
+            cache[r] = make_replicate(spec, N, noise, r, n_mon=n_mon)
+        d = cache[r]
         Xs, ys, st = standardise(d["X_train"], d["y_train"])
         f = lambda X: (np.asarray(X, float) - st["x_mean"]) / st["x_std"]
         g = lambda y: (np.asarray(y, float) - st["y_mean"]) / st["y_std"]
@@ -67,7 +118,10 @@ def train_job(spec, N, noise, reps, alpha, lr, wd, act="tanh", width=128, depth=
     T, stats = load_data(spec, N, noise, reps, device, n_mon)
     seeds = [seed_from(eq, N, noise, r, "init") for r in reps]       # same seed for main and control arm
     model = BatchedMLP(T["Xtr"].shape[-1], width, depth, act, alpha, seeds, device)
-    opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=wd)
+    for name, v in (("lr", lr), ("wd", wd)):
+        if np.ndim(v) and len(v) != len(reps):
+            raise ValueError(f"{name} must be a scalar or have one value per replicate ({len(reps)})")
+    opt = BatchedAdamW(model.parameters(), lr, wd)
     eval_steps = set(log_steps(steps, n_eval))
     snap_steps = set(log_steps(steps, n_snaps)) & eval_steps | {steps}
     keys = ("step", "train", "mon", "sel", "wnorm", "erank")
@@ -84,7 +138,8 @@ def train_job(spec, N, noise, reps, alpha, lr, wd, act="tanh", width=128, depth=
         _atomic_save({"model": model.state_dict(), "opt": opt.state_dict(), "t": t, "curves": curves}, ck)
 
     (jdir / "meta.json").write_text(json.dumps(dict(
-        job_id=jid, eq=eq, N=N, noise=noise, reps=list(reps), alpha=alpha, lr=lr, wd=wd, act=act,
+        job_id=jid, eq=eq, N=N, noise=noise, reps=list(reps), alpha=alpha, lr=np.broadcast_to(np.asarray(lr, float), (len(reps),)).tolist(),
+        wd=np.broadcast_to(np.asarray(wd, float), (len(reps),)).tolist(), act=act,
         width=width, depth=depth, steps=steps, seeds=seeds, stats=stats, d_in=int(T["Xtr"].shape[-1])), indent=1))
 
     last_ck = time.time()
