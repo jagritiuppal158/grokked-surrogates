@@ -37,3 +37,25 @@ def test_loss_goes_down_and_signals_finite(tmp_path):
     for k in ("wnorm", "erank", "mon"):
         assert np.isfinite(np.array(c[k])).all()
     assert (tmp_path / "jobs").exists() and json.loads(next((tmp_path / "jobs").glob("*/meta.json")).read_text())["reps"] == [0, 1]
+
+
+def test_batched_adamw_matches_torch_adamw():
+    from src.train.train_job import BatchedAdamW
+    torch.manual_seed(0)
+    w0 = torch.randn(2, 5, 3)
+    a = torch.nn.Parameter(w0.clone()); b = torch.nn.Parameter(w0[0].clone())
+    ours = BatchedAdamW([a], lr=[3e-3, 3e-3], wd=[0.1, 0.1]); ref = torch.optim.AdamW([b], lr=3e-3, weight_decay=0.1)
+    for _ in range(20):
+        g = torch.randn(5, 3)
+        a.grad = torch.stack([g, g]); b.grad = g.clone()
+        ours.step(); ref.step()
+    torch.testing.assert_close(a.detach()[0], b.detach(), rtol=1e-5, atol=1e-6)
+
+
+def test_per_replicate_wd_equals_separate_runs(tmp_path):
+    kw = dict(KW, reps=[0, 0], wd=[1e-3, 3e-1], steps=150)
+    both = train_job(SPEC, root=tmp_path / "both", **{k: v for k, v in kw.items() if k != "wd"}, wd=kw["wd"])["curves"]
+    for j, w in enumerate(kw["wd"]):
+        solo = train_job(SPEC, root=tmp_path / f"solo{j}", **dict(kw, reps=[0], wd=w))["curves"]
+        np.testing.assert_allclose([row[j] for row in both["train"]], [row[0] for row in solo["train"]], rtol=1e-4, atol=1e-7)
+    assert both["train"][-1][0] != both["train"][-1][1]       # the two wd values really behave differently
