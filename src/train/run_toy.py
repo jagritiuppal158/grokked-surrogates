@@ -21,21 +21,25 @@ def main():
     p.add_argument("--eq", default="FeynmanICh18Eq16"); p.add_argument("--N", type=int, default=64)
     p.add_argument("--noise", type=float, default=0.0); p.add_argument("--reps", type=int, default=3)
     p.add_argument("--alpha", type=float, default=3.0); p.add_argument("--lr", type=float, default=1e-3)
-    p.add_argument("--wd", type=float, default=1e-2); p.add_argument("--act", default="tanh")
+    p.add_argument("--wd", type=float, nargs="+", default=[1e-2],
+                   help="one or MORE weight decays; each gets its own replicates inside the same job (free sweep)")
+    p.add_argument("--act", default="tanh")
     p.add_argument("--steps", type=int, default=100000); p.add_argument("--root", default="toy_out")
-    a, _ = p.parse_known_args()
+    a = p.parse_args()
     cfg = load_cfg("train")
     spec = {r["srsd_id"]: r for r in load_registry("prereg/srsd_equations_verified.json")}[a.eq]
-    reps = list(range(a.reps)); res = {}
+    reps = list(range(a.reps)) * len(a.wd)                       # same data seeds repeated for every wd
+    wds = [w for w in a.wd for _ in range(a.reps)]
+    res = {}
     for name, alpha in (("main", a.alpha), ("control", 1.0)):
         t0 = time.time()
-        r = train_job(spec, a.N, a.noise, reps, alpha, a.lr, a.wd, a.act, cfg["width"], cfg["depth"],
+        r = train_job(spec, a.N, a.noise, reps, alpha, a.lr, wds, a.act, cfg["width"], cfg["depth"],
                       steps=a.steps, root=a.root, tag="toy")
         dt = time.time() - t0; c = r["curves"]
         print(f"[{name}] alpha={alpha} status={r['status']} {a.steps / dt:.0f} steps/s ({dt:.0f}s)")
         for i in range(len(reps)):
             out = classify_cfg(c["step"], [row[i] for row in c["train"]], [row[i] for row in c["mon"]], cfg)
-            print(f"   rep {i}: {out['label']:18s} t_fit={out['t_fit']} t_gen={out['t_gen']} final mon NMSE={c['mon'][-1][i]:.2e}")
+            print(f"   wd={wds[i]:<6g} rep {reps[i]}: {out['label']:18s} t_fit={out['t_fit']} t_gen={out['t_gen']} final mon NMSE={c['mon'][-1][i]:.2e}")
         res[name] = c
     try:
         import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
