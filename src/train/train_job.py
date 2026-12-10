@@ -29,7 +29,7 @@ def _fmt(x):
 
 
 def job_id(eq, N, noise, alpha, lr, wd, act, tag=""):
-    return f"{eq}_N{N}_n{noise:g}_a{alpha:g}_lr{_fmt(lr)}_wd{_fmt(wd)}_{act}{('_' + tag) if tag else ''}"
+    return f"{eq}_N{N}_n{noise:g}_a{_fmt(alpha)}_lr{_fmt(lr)}_wd{_fmt(wd)}_{act}{('_' + tag) if tag else ''}"
 
 
 class BatchedAdamW:
@@ -118,7 +118,7 @@ def train_job(spec, N, noise, reps, alpha, lr, wd, act="tanh", width=128, depth=
     T, stats = load_data(spec, N, noise, reps, device, n_mon)
     seeds = [seed_from(eq, N, noise, r, "init") for r in reps]       # same seed for main and control arm
     model = BatchedMLP(T["Xtr"].shape[-1], width, depth, act, alpha, seeds, device)
-    for name, v in (("lr", lr), ("wd", wd)):
+    for name, v in (("alpha", alpha), ("lr", lr), ("wd", wd)):
         if np.ndim(v) and len(v) != len(reps):
             raise ValueError(f"{name} must be a scalar or have one value per replicate ({len(reps)})")
     opt = BatchedAdamW(model.parameters(), lr, wd)
@@ -138,7 +138,7 @@ def train_job(spec, N, noise, reps, alpha, lr, wd, act="tanh", width=128, depth=
         _atomic_save({"model": model.state_dict(), "opt": opt.state_dict(), "t": t, "curves": curves}, ck)
 
     (jdir / "meta.json").write_text(json.dumps(dict(
-        job_id=jid, eq=eq, N=N, noise=noise, reps=list(reps), alpha=alpha, lr=np.broadcast_to(np.asarray(lr, float), (len(reps),)).tolist(),
+        job_id=jid, eq=eq, N=N, noise=noise, reps=list(reps), alpha=np.broadcast_to(np.asarray(alpha, float), (len(reps),)).tolist(), lr=np.broadcast_to(np.asarray(lr, float), (len(reps),)).tolist(),
         wd=np.broadcast_to(np.asarray(wd, float), (len(reps),)).tolist(), act=act,
         width=width, depth=depth, steps=steps, seeds=seeds, stats=stats, d_in=int(T["Xtr"].shape[-1])), indent=1))
 
